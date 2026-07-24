@@ -17,7 +17,7 @@ export const Route = createFileRoute("/products/$id")({
     if (!p) return { meta: [{ title: "Product not found" }] };
     return {
       meta: [
-        { title: `${p.name} — Best Price ₹${p.price.toLocaleString("en-IN")} | ArcticEdge` },
+        { title: `${p.name} — Best Price ₹${p.price.toLocaleString("en-IN")} | FusionAirCon` },
         { name: "description", content: `${p.name} at ₹${p.price.toLocaleString("en-IN")} (MRP ₹${p.mrp.toLocaleString("en-IN")}). ${p.features.join(", ")}. Free installation, EMI available.` },
         { property: "og:title", content: `${p.name} — ₹${p.price.toLocaleString("en-IN")}` },
         { property: "og:description", content: `${p.tonnage} Ton ${p.stars}-Star ${p.type} AC. ${p.features.slice(0, 2).join(", ")}.` },

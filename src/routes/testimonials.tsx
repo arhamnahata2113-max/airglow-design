@@ -8,9 +8,9 @@ import { Star } from "lucide-react";
 export const Route = createFileRoute("/testimonials")({
   head: () => ({
     meta: [
-      { title: "Customer Reviews — 4.9★ Across 2,340 Reviews | ArcticEdge" },
-      { name: "description", content: "Read what customers say about ArcticEdge AC dealership: 4.9-star average across 2,340 Google reviews from homeowners, designers, and facilities heads." },
-      { property: "og:title", content: "Customer Reviews — ArcticEdge" },
+      { title: "Customer Reviews — 4.9★ Across 2,340 Reviews | FusionAirCon" },
+      { name: "description", content: "Read what customers say about FusionAirCon AC dealership: 4.9-star average across 2,340 Google reviews from homeowners, designers, and facilities heads." },
+      { property: "og:title", content: "Customer Reviews — FusionAirCon" },
       { property: "og:description", content: "2,340 reviews. 4.9-star average. Real customers, real installations." },
       { property: "og:url", content: "/testimonials" },
     ],

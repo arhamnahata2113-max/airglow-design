@@ -8,9 +8,9 @@ import { Clock, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "AC Blog — Buying Guides, Maintenance Tips, HVAC Insights | ArcticEdge" },
+      { title: "AC Blog — Buying Guides, Maintenance Tips, HVAC Insights | FusionAirCon" },
       { name: "description", content: "Expert HVAC content: AC buying guides, inverter comparisons, tonnage selection, AMC value analysis, energy saving tips, and commercial cooling deep-dives." },
-      { property: "og:title", content: "ArcticEdge Blog — HVAC Guides & Tips" },
+      { property: "og:title", content: "FusionAirCon Blog — HVAC Guides & Tips" },
       { property: "og:description", content: "Inverter vs non-inverter, tonnage guides, AMC math, energy-saving tips." },
       { property: "og:url", content: "/blog" },
     ],

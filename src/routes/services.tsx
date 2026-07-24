@@ -8,9 +8,9 @@ import { Wrench } from "lucide-react";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "AC Services — Installation, Repair, AMC, Gas Refill | ArcticEdge" },
+      { title: "AC Services — Installation, Repair, AMC, Gas Refill | FusionAirCon" },
       { name: "description", content: "Professional AC services in India: installation, repair, gas refill, AMC, deep cleaning, uninstallation & relocation. Factory-certified engineers, 6-month workmanship warranty." },
-      { property: "og:title", content: "AC Services by ArcticEdge" },
+      { property: "og:title", content: "AC Services by FusionAirCon" },
       { property: "og:description", content: "Install, repair, AMC, deep-clean, relocate. Certified engineers, same-day response." },
       { property: "og:url", content: "/services" },
     ],

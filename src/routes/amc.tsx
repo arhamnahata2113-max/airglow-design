@@ -10,7 +10,7 @@ import { EnquiryDialog } from "@/components/EnquiryDialog";
 export const Route = createFileRoute("/amc")({
   head: () => ({
     meta: [
-      { title: "AC AMC Plans — Annual Maintenance Contracts from ₹1,999 | ArcticEdge" },
+      { title: "AC AMC Plans — Annual Maintenance Contracts from ₹1,999 | FusionAirCon" },
       { name: "description", content: "Comprehensive AC AMC plans starting ₹1,999/year. Preventive visits, gas top-up, spare parts, priority response. Protect your AC investment year-round." },
       { property: "og:title", content: "AC AMC Plans — From ₹1,999 / Year" },
       { property: "og:description", content: "3 plans: Basic Care, Comprehensive, Elite Cover. Priority response, spare parts covered." },

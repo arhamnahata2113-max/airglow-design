@@ -8,7 +8,7 @@ import { EnquiryDialog } from "@/components/EnquiryDialog";
 export const Route = createFileRoute("/commercial")({
   head: () => ({
     meta: [
-      { title: "Commercial HVAC Solutions — VRF, Chillers, Ducted AC | ArcticEdge" },
+      { title: "Commercial HVAC Solutions — VRF, Chillers, Ducted AC | FusionAirCon" },
       { name: "description", content: "End-to-end commercial HVAC: VRF/VRV design, chiller plants, ducted AC, cassette systems, BMS integration. 600+ commercial sites delivered across offices, hotels, retail, healthcare." },
       { property: "og:title", content: "Commercial HVAC — VRF, Chillers, Ducted AC" },
       { property: "og:description", content: "Design, install, and maintain commercial cooling for offices, hotels, retail, and healthcare." },
