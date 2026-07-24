@@ -85,7 +85,7 @@ function ProductDetail() {
             <div className="mt-2 text-xs text-muted-foreground">Inclusive of GST. Free standard installation.</div>
 
             <div className="mt-6 space-y-2">
-              {p.features.map((f) => (
+              {p.features.map((f: string) => (
                 <div key={f} className="flex items-start gap-2 text-sm"><Check className="h-4 w-4 text-primary shrink-0 mt-0.5" /> {f}</div>
               ))}
               <div className="flex items-start gap-2 text-sm"><Check className="h-4 w-4 text-primary shrink-0 mt-0.5" /> 1 Year Comprehensive + 10 Year Compressor Warranty</div>
