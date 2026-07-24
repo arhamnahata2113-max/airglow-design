@@ -9,7 +9,7 @@ import { Calendar, MapPin, Wrench, ShieldCheck } from "lucide-react";
 export const Route = createFileRoute("/installation")({
   head: () => ({
     meta: [
-      { title: "AC Installation Service — Book Online, Same-Day | ArcticEdge" },
+      { title: "AC Installation Service — Book Online, Same-Day | FusionAirCon" },
       { name: "description", content: "Book professional AC installation online. Starting ₹1,499. Factory-trained engineers, copper piping, drainage, stabilizer wiring. 6-month workmanship warranty." },
       { property: "og:title", content: "Book AC Installation — Same Day Available" },
       { property: "og:description", content: "Factory-trained engineers, 6-month workmanship warranty. From ₹1,499." },

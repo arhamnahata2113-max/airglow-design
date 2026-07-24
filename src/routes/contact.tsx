@@ -9,9 +9,9 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact ArcticEdge — Book Free Consultation, WhatsApp, Call" },
-      { name: "description", content: "Contact ArcticEdge in New Delhi: +91 99998 88877, hello@arcticedge.in. WhatsApp, call, or book a free site visit. 14 cities served across India." },
-      { property: "og:title", content: "Contact ArcticEdge" },
+      { title: "Contact FusionAirCon — Book Free Consultation, WhatsApp, Call" },
+      { name: "description", content: "Contact FusionAirCon in New Delhi: +91 99998 88877, hello@fusionaircon.in. WhatsApp, call, or book a free site visit. 14 cities served across India." },
+      { property: "og:title", content: "Contact FusionAirCon" },
       { property: "og:description", content: "Call, WhatsApp, or book a free site visit. Reply in 15 minutes." },
       { property: "og:url", content: "/contact" },
     ],
@@ -50,7 +50,7 @@ function Contact() {
             {[
               { Icon: MapPin, t: "Head office", d: "12 Green Park, New Delhi 110016" },
               { Icon: Phone, t: "Call us", d: "+91 99998 88877 · +91 99998 88878" },
-              { Icon: Mail, t: "Email", d: "hello@arcticedge.in · commercial@arcticedge.in" },
+              { Icon: Mail, t: "Email", d: "hello@fusionaircon.in · commercial@fusionaircon.in" },
               { Icon: Clock, t: "Hours", d: "Mon-Sat 9am-8pm · Sun 10am-4pm · 24×7 emergency AMC" },
             ].map(({ Icon, t, d }) => (
               <div key={t} className="glass rounded-2xl p-4 flex gap-3">
@@ -64,7 +64,7 @@ function Contact() {
           </div>
           <div className="mt-6 glass rounded-2xl overflow-hidden aspect-[16/10]">
             <iframe
-              title="ArcticEdge location"
+              title="FusionAirCon location"
               src="https://www.google.com/maps?q=Green+Park+New+Delhi&output=embed"
               className="w-full h-full border-0"
               loading="lazy"

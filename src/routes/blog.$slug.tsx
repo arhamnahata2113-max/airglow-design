@@ -14,7 +14,7 @@ export const Route = createFileRoute("/blog/$slug")({
     if (!p) return { meta: [{ title: "Post not found" }] };
     return {
       meta: [
-        { title: `${p.title} | ArcticEdge Blog` },
+        { title: `${p.title} | FusionAirCon Blog` },
         { name: "description", content: p.excerpt },
         { property: "og:title", content: p.title },
         { property: "og:description", content: p.excerpt },
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/blog/$slug")({
           "@type": "Article",
           headline: p.title,
           datePublished: p.date,
-          author: { "@type": "Organization", name: "ArcticEdge" },
+          author: { "@type": "Organization", name: "FusionAirCon" },
         }),
       }],
     };

@@ -11,7 +11,7 @@ export function Footer() {
               <Snowflake className="h-5 w-5 text-white" />
             </div>
             <div>
-              <div className="text-base font-bold">ArcticEdge</div>
+              <div className="text-base font-bold">FusionAirCon</div>
               <div className="text-xs text-muted-foreground">Cooling Experts since 2008</div>
             </div>
           </Link>
@@ -56,14 +56,14 @@ export function Footer() {
           <ul className="space-y-3 text-sm text-muted-foreground">
             <li className="flex gap-2"><MapPin className="h-4 w-4 shrink-0 mt-0.5 text-primary" /> 12 Green Park, New Delhi 110016</li>
             <li className="flex gap-2"><Phone className="h-4 w-4 shrink-0 mt-0.5 text-primary" /> +91 99998 88877</li>
-            <li className="flex gap-2"><Mail className="h-4 w-4 shrink-0 mt-0.5 text-primary" /> hello@arcticedge.in</li>
+            <li className="flex gap-2"><Mail className="h-4 w-4 shrink-0 mt-0.5 text-primary" /> hello@fusionaircon.in</li>
           </ul>
         </div>
       </div>
 
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-4 py-5 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-muted-foreground">
-          <div>© {new Date().getFullYear()} ArcticEdge Cooling Pvt Ltd. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} FusionAirCon Cooling Pvt Ltd. All rights reserved.</div>
           <div className="flex gap-4">
             <Link to="/privacy" className="hover:text-foreground">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-foreground">Terms &amp; Conditions</Link>

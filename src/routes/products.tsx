@@ -9,7 +9,7 @@ import { EnquiryDialog } from "@/components/EnquiryDialog";
 export const Route = createFileRoute("/products")({
   head: () => ({
     meta: [
-      { title: "AC Products — Search, Compare & Buy at Best Price | ArcticEdge" },
+      { title: "AC Products — Search, Compare & Buy at Best Price | FusionAirCon" },
       { name: "description", content: "Browse 100+ AC models across Daikin, Mitsubishi, LG, Voltas, Blue Star, Carrier, Hitachi, Panasonic, Samsung. Filter by tonnage, star rating, type. Best price guaranteed." },
       { property: "og:title", content: "AC Products Catalog — 9 Brands, Best Prices" },
       { property: "og:description", content: "Search, filter, and compare ACs by tonnage, brand, star rating, and type." },
