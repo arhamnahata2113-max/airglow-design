@@ -52,6 +52,7 @@ export const Route = createFileRoute("/products/$id")({
 function ProductDetail() {
   const { product: p } = Route.useLoaderData();
   const [enquiry, setEnquiry] = useState(false);
+  const [showDetails, setShowDetails] = useState(false);
   const discount = Math.round(((p.mrp - p.price) / p.mrp) * 100);
 
   return (
