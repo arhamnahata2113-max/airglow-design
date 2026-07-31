@@ -8,7 +8,7 @@ import { Building2 } from "lucide-react";
 export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
-      { title: "Projects — 600+ Commercial HVAC Installations | FusionAirCon" },
+      { title: "Projects — 600+ Commercial HVAC Installations | FusionAircon" },
       { name: "description", content: "Selected projects: Marriott Hotels, Infosys, Phoenix Mall, Apollo Hospitals, DLF Cyber Hub. VRF, chiller, cassette systems delivered across India." },
       { property: "og:title", content: "Featured HVAC Projects" },
       { property: "og:description", content: "Marriott, Infosys, Phoenix, Apollo, DLF — a portfolio of 600+ commercial cooling installations." },

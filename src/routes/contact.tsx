@@ -9,9 +9,9 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact FusionAirCon — Book Free Consultation, WhatsApp, Call" },
-      { name: "description", content: "Contact FusionAirCon in New Delhi: +91 99998 88877, hello@fusionaircon.in. WhatsApp, call, or book a free site visit. 14 cities served across India." },
-      { property: "og:title", content: "Contact FusionAirCon" },
+      { title: "Contact FusionAircon — Book Free Consultation, WhatsApp, Call" },
+      { name: "description", content: "Contact FusionAircon in New Delhi: +91 99998 88877, hello@fusionaircon.in. WhatsApp, call, or book a free site visit. 14 cities served across India." },
+      { property: "og:title", content: "Contact FusionAircon" },
       { property: "og:description", content: "Call, WhatsApp, or book a free site visit. Reply in 15 minutes." },
       { property: "og:url", content: "/contact" },
     ],
@@ -64,7 +64,7 @@ function Contact() {
           </div>
           <div className="mt-6 glass rounded-2xl overflow-hidden aspect-[16/10]">
             <iframe
-              title="FusionAirCon location"
+              title="FusionAircon location"
               src="https://www.google.com/maps?q=Green+Park+New+Delhi&output=embed"
               className="w-full h-full border-0"
               loading="lazy"

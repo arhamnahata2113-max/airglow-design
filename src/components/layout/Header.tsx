@@ -49,7 +49,7 @@ export function Header() {
               <Snowflake className="h-5 w-5 text-white" />
             </div>
             <div className="leading-tight">
-              <div className="text-sm font-bold tracking-tight">FusionAirCon</div>
+              <div className="text-sm font-bold tracking-tight">FusionAircon</div>
               <div className="text-[10px] text-muted-foreground -mt-0.5">Cooling Experts</div>
             </div>
           </Link>

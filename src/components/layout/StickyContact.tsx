@@ -5,7 +5,7 @@ export function StickyContact() {
   return (
     <div className="fixed z-40 bottom-4 right-4 flex flex-col gap-2">
       <motion.a
-        href="https://wa.me/919999888877?text=Hi%20FusionAirCon%2C%20I%27d%20like%20a%20quote"
+        href="https://wa.me/919999888877?text=Hi%20FusionAircon%2C%20I%27d%20like%20a%20quote"
         target="_blank"
         rel="noreferrer"
         initial={{ scale: 0, opacity: 0 }}

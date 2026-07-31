@@ -5,10 +5,10 @@ import { PageHero } from "@/components/PageHero";
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy | FusionAirCon" },
-      { name: "description", content: "FusionAirCon privacy policy: how we collect, use, and protect your personal data when you enquire, book service, or purchase from us." },
-      { property: "og:title", content: "Privacy Policy — FusionAirCon" },
-      { property: "og:description", content: "How FusionAirCon collects, uses, and protects your data." },
+      { title: "Privacy Policy | FusionAircon" },
+      { name: "description", content: "FusionAircon privacy policy: how we collect, use, and protect your personal data when you enquire, book service, or purchase from us." },
+      { property: "og:title", content: "Privacy Policy — FusionAircon" },
+      { property: "og:description", content: "How FusionAircon collects, uses, and protects your data." },
       { property: "og:url", content: "/privacy" },
     ],
     links: [{ rel: "canonical", href: "/privacy" }],

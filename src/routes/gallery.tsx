@@ -7,9 +7,9 @@ import { Camera } from "lucide-react";
 export const Route = createFileRoute("/gallery")({
   head: () => ({
     meta: [
-      { title: "Gallery — AC Installation & Project Photos | FusionAirCon" },
-      { name: "description", content: "Photo gallery of FusionAirCon AC installations across homes, offices, hotels, retail, and healthcare. Concealed installs, cassette AC, VRF outdoor units, copper piping craft." },
-      { property: "og:title", content: "FusionAirCon Installation Gallery" },
+      { title: "Gallery — AC Installation & Project Photos | FusionAircon" },
+      { name: "description", content: "Photo gallery of FusionAircon AC installations across homes, offices, hotels, retail, and healthcare. Concealed installs, cassette AC, VRF outdoor units, copper piping craft." },
+      { property: "og:title", content: "FusionAircon Installation Gallery" },
       { property: "og:description", content: "See the craft: concealed installs, cassette AC, VRF systems, copper piping." },
       { property: "og:url", content: "/gallery" },
     ],

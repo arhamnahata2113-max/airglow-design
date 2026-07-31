@@ -7,9 +7,9 @@ import { ChevronRight } from "lucide-react";
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "FAQ — AC Installation, AMC, Pricing Questions Answered | FusionAirCon" },
-      { name: "description", content: "Common questions about AC brands, installation cost, AMC plans, EMI, warranty, tonnage selection, and gas refills — answered by FusionAirCon's HVAC experts." },
-      { property: "og:title", content: "FusionAirCon FAQ" },
+      { title: "FAQ — AC Installation, AMC, Pricing Questions Answered | FusionAircon" },
+      { name: "description", content: "Common questions about AC brands, installation cost, AMC plans, EMI, warranty, tonnage selection, and gas refills — answered by FusionAircon's HVAC experts." },
+      { property: "og:title", content: "FusionAircon FAQ" },
       { property: "og:description", content: "AC brands, installation, AMC, EMI, warranty — all your questions answered." },
       { property: "og:url", content: "/faq" },
     ],

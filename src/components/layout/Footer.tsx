@@ -11,7 +11,7 @@ export function Footer() {
               <Snowflake className="h-5 w-5 text-white" />
             </div>
             <div>
-              <div className="text-base font-bold">FusionAirCon</div>
+              <div className="text-base font-bold">FusionAircon</div>
               <div className="text-xs text-muted-foreground">Cooling Experts since 2008</div>
             </div>
           </Link>
@@ -63,7 +63,7 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-4 py-5 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-muted-foreground">
-          <div>© {new Date().getFullYear()} FusionAirCon Cooling Pvt Ltd. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} FusionAircon Cooling Pvt Ltd. All rights reserved.</div>
           <div className="flex gap-4">
             <Link to="/privacy" className="hover:text-foreground">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-foreground">Terms &amp; Conditions</Link>
