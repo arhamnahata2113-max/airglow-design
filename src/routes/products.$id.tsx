@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { products } from "@/data/site";
-import { Snowflake, Check, ArrowLeft, Phone, MessageCircle } from "lucide-react";
+import { Snowflake, Check, ArrowLeft, Phone, MessageCircle, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { EnquiryDialog } from "@/components/EnquiryDialog";
 import { EmiCalculator } from "@/components/EmiCalculator";
@@ -52,6 +52,7 @@ export const Route = createFileRoute("/products/$id")({
 function ProductDetail() {
   const { product: p } = Route.useLoaderData();
   const [enquiry, setEnquiry] = useState(false);
+  const [showDetails, setShowDetails] = useState(false);
   const discount = Math.round(((p.mrp - p.price) / p.mrp) * 100);
 
   return (
@@ -120,6 +121,28 @@ function ProductDetail() {
                 </div>
               ))}
             </div>
+            {p.details && p.details.length > 0 && (
+              <div className="mt-4 glass rounded-2xl overflow-hidden">
+                <button
+                  onClick={() => setShowDetails((s) => !s)}
+                  className="w-full px-5 py-3 flex items-center justify-between text-sm font-semibold hover:bg-white/5 transition-colors"
+                  aria-expanded={showDetails}
+                >
+                  Detailed Specifications
+                  <ChevronDown className={`h-4 w-4 text-muted-foreground transition-transform ${showDetails ? "rotate-180" : ""}`} />
+                </button>
+                {showDetails && (
+                  <div className="px-5 pb-4 space-y-3 border-t border-white/10">
+                    {p.details.map((d: { label: string; value: string }) => (
+                      <div key={d.label} className="pt-3">
+                        <div className="text-xs text-muted-foreground">{d.label}</div>
+                        <div className="text-sm font-medium mt-0.5">{d.value}</div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
           </div>
           <EmiCalculator defaultPrice={p.price} />
         </div>

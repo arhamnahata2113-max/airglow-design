@@ -23,11 +23,18 @@ export type Product = {
   price: number;
   mrp: number;
   features: string[];
+  details?: { label: string; value: string }[];
 };
 
 export const products: Product[] = [
   { id: "p1", name: "MSY-JW18VF 5-Star Inverter", brand: "Mitsubishi Electric", brandSlug: "mitsubishi-electric", type: "Split", tonnage: 1.5, stars: 5, inverter: true, price: 62990, mrp: 74990, features: ["Econo Cool", "Anti-Allergy Filter", "Silent Operation 21dB"] },
-  { id: "p2", name: "FTKF50 Daikin Inverter", brand: "Daikin", brandSlug: "daikin", type: "Split", tonnage: 1.5, stars: 5, inverter: true, price: 54990, mrp: 65990, features: ["PM 2.5 Filter", "Coanda Airflow", "Copper Condenser"] },
+  { id: "p2", name: "FTKF50 Daikin Inverter", brand: "Daikin", brandSlug: "daikin", type: "Split", tonnage: 1.5, stars: 5, inverter: true, price: 54990, mrp: 65990, features: ["PM 2.5 Filter", "Coanda Airflow", "Copper Condenser"], details: [
+    { label: "Capacity", value: "1.5 Ton" },
+    { label: "Energy Rating", value: "5-Star (ISEER: up to 5.8 to 6.2 depending on the exact sub-model)" },
+    { label: "Compressor", value: "Neo Swing Inverter Compressor (reduces friction, vibration, and refrigerant gas leaks)" },
+    { label: "Refrigerant", value: "R-32 (Eco-friendly with zero Ozone Depletion Potential)" },
+    { label: "Condenser Coil", value: "100% Copper with anti-corrosion coating" },
+  ] },
   { id: "p3", name: "LG AI Dual Inverter 1.5T", brand: "LG", brandSlug: "lg", type: "Split", tonnage: 1.5, stars: 5, inverter: true, price: 49990, mrp: 62990, features: ["AI Convertible 6-in-1", "HD Filter with Anti-Virus", "Ocean Black Protection"] },
   { id: "p4", name: "Voltas 185V Vectra Elegant", brand: "Voltas", brandSlug: "voltas", type: "Split", tonnage: 1.5, stars: 5, inverter: true, price: 42990, mrp: 55990, features: ["Adjustable 4-in-1", "Turbo Mode", "Anti-Dust Filter"] },
   { id: "p5", name: "Blue Star 5CNHW18PAFU", brand: "Blue Star", brandSlug: "blue-star", type: "Split", tonnage: 1.5, stars: 5, inverter: true, price: 46990, mrp: 58990, features: ["iFeel Technology", "Precision Cooling", "Nano BluProtect"] },
