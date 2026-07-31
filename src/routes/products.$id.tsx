@@ -133,7 +133,7 @@ function ProductDetail() {
                 </button>
                 {showDetails && (
                   <div className="px-5 pb-4 space-y-3 border-t border-white/10">
-                    {p.details.map((d) => (
+                    {p.details.map((d: { label: string; value: string }) => (
                       <div key={d.label} className="pt-3">
                         <div className="text-xs text-muted-foreground">{d.label}</div>
                         <div className="text-sm font-medium mt-0.5">{d.value}</div>
