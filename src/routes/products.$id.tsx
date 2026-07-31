@@ -121,6 +121,28 @@ function ProductDetail() {
                 </div>
               ))}
             </div>
+            {p.details && p.details.length > 0 && (
+              <div className="mt-4 glass rounded-2xl overflow-hidden">
+                <button
+                  onClick={() => setShowDetails((s) => !s)}
+                  className="w-full px-5 py-3 flex items-center justify-between text-sm font-semibold hover:bg-white/5 transition-colors"
+                  aria-expanded={showDetails}
+                >
+                  Detailed Specifications
+                  <ChevronDown className={`h-4 w-4 text-muted-foreground transition-transform ${showDetails ? "rotate-180" : ""}`} />
+                </button>
+                {showDetails && (
+                  <div className="px-5 pb-4 space-y-3 border-t border-white/10">
+                    {p.details.map((d) => (
+                      <div key={d.label} className="pt-3">
+                        <div className="text-xs text-muted-foreground">{d.label}</div>
+                        <div className="text-sm font-medium mt-0.5">{d.value}</div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
           </div>
           <EmiCalculator defaultPrice={p.price} />
         </div>
