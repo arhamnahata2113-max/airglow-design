@@ -10,9 +10,9 @@ import { EmiCalculator } from "@/components/EmiCalculator";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "FusionAirCon — Premium AC Dealer, Installation & AMC | Daikin, Mitsubishi, LG, Voltas" },
+      { title: "FusionAircon — Premium AC Dealer, Installation & AMC | Daikin, Mitsubishi, LG, Voltas" },
       { name: "description", content: "India's premium multi-brand AC dealer. Best prices on Daikin, Mitsubishi, LG, Voltas, Blue Star. Expert installation, AMC plans, commercial HVAC. 40,000+ homes cooled." },
-      { property: "og:title", content: "FusionAirCon — Premium AC Dealer & HVAC Experts" },
+      { property: "og:title", content: "FusionAircon — Premium AC Dealer & HVAC Experts" },
       { property: "og:description", content: "Best prices on 9+ AC brands, expert installation, AMC & commercial HVAC solutions." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/")({
       children: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        name: "FusionAirCon Cooling",
+        name: "FusionAircon Cooling",
         image: "/favicon.ico",
         telephone: "+91-99998-88877",
         priceRange: "₹₹",

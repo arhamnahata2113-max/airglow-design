@@ -7,9 +7,9 @@ import { Award, Users, Sparkles, Target } from "lucide-react";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About FusionAirCon — 17 Years of Cooling Expertise Across India" },
-      { name: "description", content: "Since 2008 FusionAirCon has cooled 40,000+ homes and 600+ commercial sites across India. Meet the engineering team behind our multi-brand AC dealership." },
-      { property: "og:title", content: "About FusionAirCon — HVAC Experts Since 2008" },
+      { title: "About FusionAircon — 17 Years of Cooling Expertise Across India" },
+      { name: "description", content: "Since 2008 FusionAircon has cooled 40,000+ homes and 600+ commercial sites across India. Meet the engineering team behind our multi-brand AC dealership." },
+      { property: "og:title", content: "About FusionAircon — HVAC Experts Since 2008" },
       { property: "og:description", content: "40,000+ homes, 600+ commercial projects, 9 world-class brands. Meet our team." },
       { property: "og:url", content: "/about" },
     ],
@@ -27,13 +27,13 @@ function About() {
   ];
   return (
     <SiteLayout>
-      <PageHero eyebrow="About us" title={<>Comfort is <span className="gradient-text">a craft</span>. We've spent 17 years perfecting it.</>} subtitle="FusionAirCon started in 2008 as a two-person shop in Green Park. Today we're 180 engineers strong, serving 14 cities and a client roster that includes Marriott, Infosys, Apollo, and 40,000 Indian homes." />
+      <PageHero eyebrow="About us" title={<>Comfort is <span className="gradient-text">a craft</span>. We've spent 17 years perfecting it.</>} subtitle="FusionAircon started in 2008 as a two-person shop in Green Park. Today we're 180 engineers strong, serving 14 cities and a client roster that includes Marriott, Infosys, Apollo, and 40,000 Indian homes." />
       <section className="mx-auto max-w-7xl px-4 py-14 grid md:grid-cols-2 gap-10">
         <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
           <div className="text-xs uppercase tracking-widest text-muted-foreground">Our story</div>
           <h2 className="text-3xl md:text-4xl font-bold mt-3">Started as installers. Built into a national HVAC brand.</h2>
           <div className="mt-4 space-y-4 text-muted-foreground">
-            <p>Our founder Rohit Malhotra spent a decade on Mitsubishi Electric's factory floor before starting FusionAirCon with a promise: no customer should have to choose between "cheap" and "reliable."</p>
+            <p>Our founder Rohit Malhotra spent a decade on Mitsubishi Electric's factory floor before starting FusionAircon with a promise: no customer should have to choose between "cheap" and "reliable."</p>
             <p>Seventeen years later, that promise has scaled to 180 engineers, 9 brand partnerships, and one of India's best-loved HVAC brands — with a 4.9 Google rating across 2,340 reviews.</p>
             <p>We still install the first AC of every new engineer we hire, ourselves. It keeps us honest about the craft.</p>
           </div>

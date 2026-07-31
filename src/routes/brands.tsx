@@ -8,7 +8,7 @@ import { ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/brands")({
   head: () => ({
     meta: [
-      { title: "AC Brands — Daikin, Mitsubishi, LG, Voltas, Blue Star & More | FusionAirCon" },
+      { title: "AC Brands — Daikin, Mitsubishi, LG, Voltas, Blue Star & More | FusionAircon" },
       { name: "description", content: "Authorized dealer for 9 premium AC brands: Daikin, Mitsubishi Electric, LG, Voltas, Blue Star, Carrier, Hitachi, Panasonic, Samsung. Best prices, genuine warranty." },
       { property: "og:title", content: "9 Premium AC Brands Under One Roof" },
       { property: "og:description", content: "Authorized dealer with best prices across Daikin, Mitsubishi, LG, Voltas and more." },
