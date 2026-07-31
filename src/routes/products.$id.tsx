@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { products } from "@/data/site";
-import { Snowflake, Check, ArrowLeft, Phone, MessageCircle } from "lucide-react";
+import { Snowflake, Check, ArrowLeft, Phone, MessageCircle, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { EnquiryDialog } from "@/components/EnquiryDialog";
 import { EmiCalculator } from "@/components/EmiCalculator";
