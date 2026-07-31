@@ -23,6 +23,7 @@ export type Product = {
   price: number;
   mrp: number;
   features: string[];
+  details?: { label: string; value: string }[];
 };
 
 export const products: Product[] = [
