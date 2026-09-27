@@ -1,7 +1,9 @@
 import { Link } from "@tanstack/react-router";
-import { Menu, X, Snowflake, Sun, Moon, Phone } from "lucide-react";
+import { Menu, X, Snowflake, Sun, Moon, Phone, UserRound, LogOut } from "lucide-react";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
+import { Link, useNavigate } from "@tanstack/react-router";
+import { useAuth } from "@/lib/auth";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -20,6 +22,13 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [dark, setDark] = useState(true);
+  const { user, signOut } = useAuth();
+  const navigate = useNavigate();
+
+  async function handleSignOut() {
+    await signOut();
+    await navigate({ to: "/", replace: true });
+  }
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -76,6 +85,12 @@ export function Header() {
             >
               {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
+            {user ? <div className="hidden md:flex items-center gap-1"><Link to="/account" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium glass hover:bg-white/10 transition"><UserRound className="h-3.5 w-3.5" /> Account</Link><button type="button" onClick={handleSignOut} aria-label="Sign out" className="grid h-9 w-9 place-items-center rounded-lg hover:bg-white/5"><LogOut className="h-4 w-4" /></button></div> : <Link
+              to="/auth"
+              className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium glass hover:bg-white/10 transition"
+            >
+              <UserRound className="h-3.5 w-3.5" /> Sign in
+            </Link>}
             <a
               href="tel:+919999888877"
               className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium bg-[image:var(--gradient-brand)] text-white hover:opacity-95 transition"

@@ -1,7 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { Snowflake, Facebook, Instagram, Youtube, Linkedin, MapPin, Mail, Phone } from "lucide-react";
+import { useAuth } from "@/lib/auth";
 
 export function Footer() {
+  const { user } = useAuth();
   return (
     <footer className="mt-24 border-t border-white/10 bg-black/40">
       <div className="mx-auto max-w-7xl px-4 py-14 grid grid-cols-1 md:grid-cols-4 gap-10">
@@ -30,6 +32,7 @@ export function Footer() {
         <div>
           <div className="text-sm font-semibold mb-3">Explore</div>
           <ul className="space-y-2 text-sm text-muted-foreground">
+            <li><Link to={user ? "/account" : "/auth"} className="hover:text-foreground">{user ? "My Account" : "Sign in"}</Link></li>
             <li><Link to="/products" className="hover:text-foreground">All Products</Link></li>
             <li><Link to="/brands" className="hover:text-foreground">Brands</Link></li>
             <li><Link to="/services" className="hover:text-foreground">Services</Link></li>
